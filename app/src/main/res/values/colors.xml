@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sage Green & Earth Tones -->
+    <color name="primary">#7b9e87</color>
+    <color name="primary_dark">#5c7c68</color>
+    <color name="accent">#e2a76f</color>
+    <color name="background">#f4f7f5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#2d3730</color>
+    <color name="text_secondary">#6f7a73</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_bg">#ffffff</color>
+    <color name="input_bg">#e8eee9</color>
+</resources>

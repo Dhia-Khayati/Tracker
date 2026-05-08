@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#e2a76f</color>
+    <color name="background">#f4f7f5</color>
+    <color name="card_bg">#ffffff</color>
+    <color name="input_bg">#e8eee9</color>
+    <color name="primary">#7b9e87</color>
+    <color name="primary_dark">#5c7c68</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#2d3730</color>
+    <color name="text_secondary">#6f7a73</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">SmartHabit AI</string>
+    <string name="gcm_defaultSenderId" translatable="false">448882686051</string>
+    <string name="google_api_key" translatable="false">AIzaSyBy7zeCBSWwegyV7mJ2V98NVUhK-7SFDfk</string>
+    <string name="google_app_id" translatable="false">1:448882686051:android:004ebbb2c79188894fe056</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBy7zeCBSWwegyV7mJ2V98NVUhK-7SFDfk</string>
+    <string name="google_storage_bucket" translatable="false">smarthabit-10744.firebasestorage.app</string>
+    <string name="project_id" translatable="false">smarthabit-10744</string>
+    <style name="ShapeAppearance.SmartHabit.LargeComponent" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+    <style name="ShapeAppearance.SmartHabit.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.SmartHabit.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Theme.SmartHabit" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+        
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.SmartHabit.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.SmartHabit.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.SmartHabit.LargeComponent</item>
+    </style>
+</resources>
